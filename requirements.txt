@@ -1,0 +1,4 @@
+# No external dependencies. The whole service runs on Python's standard
+# library (http.server, urllib, json, hashlib, threading), so there's
+# nothing to install here. Kept as an explicit empty file so the Dockerfile
+# has a stable COPY target if you ever add packages (e.g. a real OpenAI SDK).
